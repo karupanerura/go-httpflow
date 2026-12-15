@@ -1,6 +1,6 @@
 # httpflow
 
-[![Build Status](https://travis-ci.org/karupanerura/go-httpflow.svg?branch=master)](https://travis-ci.org/karupanerura/go-httpflow)
+[![Actions Status](https://github.com/karupanerura/go-httpflow/actions/workflows/test.yaml/badge.svg)](https://github.com/karupanerura/go-httpflow/actions)
 [![codecov](https://codecov.io/gh/karupanerura/go-httpflow/branch/master/graph/badge.svg)](https://codecov.io/gh/karupanerura/go-httpflow)
 [![GoDoc](https://godoc.org/github.com/karupanerura/go-httpflow?status.svg)](http://godoc.org/github.com/karupanerura/go-httpflow)
 
