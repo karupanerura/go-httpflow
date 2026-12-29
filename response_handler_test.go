@@ -31,7 +31,7 @@ func TestRawResponseHandler(t *testing.T) {
 	}
 
 	if handler.RawResponse != res {
-		t.Errorf("Should be same pointer, but got: %d", handler.RawResponse)
+		t.Errorf("Should be same pointer, but got: %p", handler.RawResponse)
 	}
 }
 
